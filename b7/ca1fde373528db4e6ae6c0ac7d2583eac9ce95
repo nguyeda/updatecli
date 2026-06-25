@@ -1,0 +1,26 @@
+pkg/plugins/autodiscovery/pyproject/main_test.go
+  s_5fd7100b9d5aee::t_eeb82dccfac137 551,555
+  s_5fd7100b9d5aee::t_beff85769ea789 550,552-554,556-577,579
+  s_5fd7100b9d5aee::t_b67f650f0759ee 578
+  s_5fd7100b9d5aee::t_b129409a7a7531 547-549
+pkg/plugins/autodiscovery/pyproject/testdata/subdir_project/foo/bar/pyproject.toml
+  s_5fd7100b9d5aee::t_cc07623a559ed8 1-6
+pkg/plugins/autodiscovery/pyproject/dependencies.go
+  s_5fd7100b9d5aee::t_caff96e5e4a191 215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.1",
+  "base_commit_sha": "b7ca1fde373528db4e6ae6c0ac7d2583eac9ce95",
+  "prompts": {},
+  "sessions": {
+    "s_5fd7100b9d5aee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b8d32785-bcb9-4d94-a0d6-270c4652e64c",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "David Nguyen <david@nguyen.eu>"
+    }
+  }
+}
